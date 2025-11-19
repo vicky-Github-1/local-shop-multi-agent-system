@@ -1,0 +1,677 @@
+[
+  {
+    "id": 1,
+    "name": "Sharma General Store",
+    "location": "Kakadeo, Kanpur",
+    "inventory": [
+      {
+        "item": "Colgate",
+        "price": 55,
+        "qty": 12
+      },
+      {
+        "item": "Milk",
+        "price": 28,
+        "qty": 35
+      },
+      {
+        "item": "Bread",
+        "price": 25,
+        "qty": 18
+      },
+      {
+        "item": "Sugar",
+        "price": 42,
+        "qty": 40
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Gupta Provision Store",
+    "location": "Kalyanpur, Kanpur",
+    "inventory": [
+      {
+        "item": "Colgate",
+        "price": 54,
+        "qty": 9
+      },
+      {
+        "item": "Pepsi",
+        "price": 20,
+        "qty": 45
+      },
+      {
+        "item": "Chips",
+        "price": 20,
+        "qty": 55
+      },
+      {
+        "item": "Sompapdi",
+        "price": 48,
+        "qty": 15
+      },
+      {
+        "item": "Maggi",
+        "price": 14,
+        "qty": 30
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "New Modern Mart",
+    "location": "Swaroop Nagar, Kanpur",
+    "inventory": [
+      {
+        "item": "Dettol",
+        "price": 35,
+        "qty": 15
+      },
+      {
+        "item": "Colgate",
+        "price": 57,
+        "qty": 30
+      },
+      {
+        "item": "Sugar",
+        "price": 69,
+        "qty": 50
+      },
+      {
+        "item": "Powder",
+        "price": 10,
+        "qty": 20
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Vishal Mega Mart",
+    "location": "Kalyanpur, Kanpur",
+    "inventory": [
+      {
+        "item": "Rice",
+        "price": 50,
+        "qty": 100
+      },
+      {
+        "item": "Oil",
+        "price": 196,
+        "qty": 40
+      },
+      {
+        "item": "Salt",
+        "price": 20,
+        "qty": 80
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Golden Basket Departmental Store",
+    "location": "Ranjeet Nagar, Kanpur",
+    "inventory": [
+      {
+        "item": "Flour",
+        "price": 35,
+        "qty": 60
+      },
+      {
+        "item": "Sugar",
+        "price": 43,
+        "qty": 70
+      },
+      {
+        "item": "Tea",
+        "price": 70,
+        "qty": 30
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Supermarket 24X7",
+    "location": "Parade, Mall Road, Kanpur",
+    "inventory": [
+      {
+        "item": "Colgate",
+        "price": 60,
+        "qty": 20
+      },
+      {
+        "item": "Chips",
+        "price": 15,
+        "qty": 50
+      },
+      {
+        "item": "Coffee",
+        "price": 120,
+        "qty": 25
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "New Kohli General Stores",
+    "location": "Naveen Market, Parade, Kanpur",
+    "inventory": [
+      {
+        "item": "Bread",
+        "price": 25,
+        "qty": 25
+      },
+      {
+        "item": "Butter",
+        "price": 75,
+        "qty": 20
+      },
+      {
+        "item": "Eggs",
+        "price": 6,
+        "qty": 200
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Kanhaiya Enterprises",
+    "location": "Barra World Bank, Kanpur",
+    "inventory": [
+      {
+        "item": "Candle",
+        "price": 5,
+        "qty": 100
+      },
+      {
+        "item": "Chips",
+        "price": 10,
+        "qty": 80
+      },
+      {
+        "item": "Juice",
+        "price": 30,
+        "qty": 40
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Deep Kirana Store",
+    "location": "Ganeshpur, Kanpur",
+    "inventory": [
+      {
+        "item": "Soap",
+        "price": 25,
+        "qty": 60
+      },
+      {
+        "item": "Shampoo",
+        "price": 90,
+        "qty": 25
+      },
+      {
+        "item": "Toothpaste",
+        "price": 55,
+        "qty": 40
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Gajanan Traders",
+    "location": "Kalyanpur, Kanpur",
+    "inventory": [
+      {
+        "item": "Rice",
+        "price": 48,
+        "qty": 70
+      },
+      {
+        "item": "Dal",
+        "price": 80,
+        "qty": 50
+      },
+      {
+        "item": "Tea",
+        "price": 68,
+        "qty": 40
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Maya Grocery Shop",
+    "location": "Kanpur Cantt, Kanpur",
+    "inventory": [
+      {
+        "item": "Milk",
+        "price": 30,
+        "qty": 45
+      },
+      {
+        "item": "Bread",
+        "price": 28,
+        "qty": 35
+      },
+      {
+        "item": "Jam",
+        "price": 110,
+        "qty": 20
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "KGN Foods",
+    "location": "Faithfulganj, Kanpur",
+    "inventory": [
+      {
+        "item": "Oil",
+        "price": 160,
+        "qty": 50
+      },
+      {
+        "item": "Sugar",
+        "price": 44,
+        "qty": 65
+      },
+      {
+        "item": "Biscuits",
+        "price": 40,
+        "qty": 90
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Surendra General Store",
+    "location": "Anwarganj, Kanpur",
+    "inventory": [
+      {
+        "item": "Salt",
+        "price": 20,
+        "qty": 100
+      },
+      {
+        "item": "Maggi",
+        "price": 14,
+        "qty": 70
+      },
+      {
+        "item": "Chips",
+        "price": 12,
+        "qty": 90
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Rajkumar Kirana Store",
+    "location": "Jajmau, Kanpur",
+    "inventory": [
+      {
+        "item": "Sugar",
+        "price": 45,
+        "qty": 55
+      },
+      {
+        "item": "Flour",
+        "price": 36,
+        "qty": 80
+      },
+      {
+        "item": "Cooking Oil",
+        "price": 155,
+        "qty": 40
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Pintu Dhaniya Mirchi Wale",
+    "location": "Gujaini, Kanpur",
+    "inventory": [
+      {
+        "item": "Spices",
+        "price": 56,
+        "qty": 100
+      },
+      {
+        "item": "Turmeric",
+        "price": 70,
+        "qty": 50
+      },
+      {
+        "item": "Chilli Powder",
+        "price": 55,
+        "qty": 50
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Anjali Traders",
+    "location": "Barra 6, Kanpur",
+    "inventory": [
+      {
+        "item": "Chips",
+        "price": 12,
+        "qty": 120
+      },
+      {
+        "item": "Soda",
+        "price": 20,
+        "qty": 80
+      },
+      {
+        "item": "Biscuits",
+        "price": 45,
+        "qty": 100
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Home Basket Departmental Store",
+    "location": "Govind Nagar, Kanpur",
+    "inventory": [
+      {
+        "item": "Bread",
+        "price": 28,
+        "qty": 40
+      },
+      {
+        "item": "Milk",
+        "price": 29,
+        "qty": 60
+      },
+      {
+        "item": "Butter",
+        "price": 80,
+        "qty": 30
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Smart Point (Reliance Kirana)",
+    "location": "Tatya Tope Nagar, Kanpur",
+    "inventory": [
+      {
+        "item": "Shampoo",
+        "price": 95,
+        "qty": 25
+      },
+      {
+        "item": "Toothpaste",
+        "price": 60,
+        "qty": 40
+      },
+      {
+        "item": "Soap",
+        "price": 23,
+        "qty": 90
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Sanjeev Provision Store",
+    "location": "Barra 2, Kanpur",
+    "inventory": [
+      {
+        "item": "Oil",
+        "price": 145,
+        "qty": 50
+      },
+      {
+        "item": "Tea",
+        "price": 65,
+        "qty": 60
+      },
+      {
+        "item": "Sugar",
+        "price": 43,
+        "qty": 70
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Mahadev Departmental Store",
+    "location": "Govind Nagar, Kanpur",
+    "inventory": [
+      {
+        "item": "Rice",
+        "price": 49,
+        "qty": 90
+      },
+      {
+        "item": "Dal",
+        "price": 82,
+        "qty": 75
+      },
+      {
+        "item": "Salt",
+        "price": 21,
+        "qty": 100
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Super Grocery",
+    "location": "Anwarganj, Kanpur",
+    "inventory": [
+      {
+        "item": "Soap",
+        "price": 25,
+        "qty": 70
+      },
+      {
+        "item": "Detergent",
+        "price": 150,
+        "qty": 40
+      },
+      {
+        "item": "Soda",
+        "price": 18,
+        "qty": 100
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "J B Super Mart",
+    "location": "Shyam Nagar, Kanpur",
+    "inventory": [
+      {
+        "item": "Bread",
+        "price": 27,
+        "qty": 50
+      },
+      {
+        "item": "Chips",
+        "price": 13,
+        "qty": 100
+      },
+      {
+        "item": "Milk",
+        "price": 28,
+        "qty": 70
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "South Mart",
+    "location": "Barra, Kanpur",
+    "inventory": [
+      {
+        "item": "Colgate",
+        "price": 57,
+        "qty": 30
+      },
+      {
+        "item": "Toothbrush",
+        "price": 15,
+        "qty": 40
+      },
+      {
+        "item": "Chocolates",
+        "price": 20,
+        "qty": 70
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Agarwal Store",
+    "location": "Lal Bangla, Kanpur",
+    "inventory": [
+      {
+        "item": "Rice",
+        "price": 50,
+        "qty": 80
+      },
+      {
+        "item": "Oil",
+        "price": 140,
+        "qty": 60
+      },
+      {
+        "item": "Salt",
+        "price": 22,
+        "qty": 120
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Mayur Kirana",
+    "location": "Kidwai Nagar, Kanpur",
+    "inventory": [
+      {
+        "item": "Flour",
+        "price": 38,
+        "qty": 70
+      },
+      {
+        "item": "Sugar",
+        "price": 45,
+        "qty": 80
+      },
+      {
+        "item": "Tea",
+        "price": 75,
+        "qty": 50
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Rajesh Provision Store",
+    "location": "Kidwai Nagar, Kanpur",
+    "inventory": [
+      {
+        "item": "Oil",
+        "price": 155,
+        "qty": 40
+      },
+      {
+        "item": "Biscuits",
+        "price": 45,
+        "qty": 90
+      },
+      {
+        "item": "Maggi",
+        "price": 14,
+        "qty": 120
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Chotu Kirana",
+    "location": "J K Puri, Kanpur",
+    "inventory": [
+      {
+        "item": "Milk",
+        "price": 29,
+        "qty": 55
+      },
+      {
+        "item": "Paneer",
+        "price": 120,
+        "qty": 20
+      },
+      {
+        "item": "Butter",
+        "price": 85,
+        "qty": 30
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Raj Aushadhi Store",
+    "location": "Maharajpur, Kanpur",
+    "inventory": [
+      {
+        "item": "Medicinal Powder",
+        "price": 30,
+        "qty": 40
+      },
+      {
+        "item": "Soap",
+        "price": 20,
+        "qty": 70
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "New Mighty Mart",
+    "location": "Swaroop Nagar, Lucknow",
+    "inventory": [
+      {
+        "item": "Cetaphil",
+        "price": 35,
+        "qty": 15
+      },
+      {
+        "item": "Rice",
+        "price": 45,
+        "qty": 50
+      },
+      {
+        "item": "Dry Fruits",
+        "price": 69,
+        "qty": 25
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Grocery Plus",
+    "location": "Barra Road, Kanpur",
+    "inventory": [
+      {
+        "item": "Sugar",
+        "price": 44,
+        "qty": 65
+      },
+      {
+        "item": "Oil",
+        "price": 150,
+        "qty": 45
+      },
+      {
+        "item": "Bread",
+        "price": 28,
+        "qty": 60
+      }
+    ]
+  }
+]
